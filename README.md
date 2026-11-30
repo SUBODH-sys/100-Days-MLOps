@@ -18,7 +18,7 @@ Bridge the gap between machine learning experimentation and production-ready AI 
 | :--- | :--- | :--- |
 | **Task 01** | Clarify Bugs with AI | [clarify_bugs.py](./AI/clarify_bugs.py) |
 | **Task 02** | Create an AI Chatbot | [create_chatbot.py](./AI/create_chatbot.py) |
-| **Task 03** | Generate Code Comments with AI | *In progress...* |
+| **Task 03** | Generate Code Comments with AI | [commenter.py](./AI/commenter.py) |
 | **Task 04** | Perform Comparisons with AI | *Locked* |
 | **Task 05** | Convert Data with AI | *Locked* |
 | **Task 06** | Use AI as an Email Assistant | *Locked* |
