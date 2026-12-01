@@ -12,14 +12,14 @@ Bridge the gap between machine learning experimentation and production-ready AI 
 
 ---
 
-## 📅 Daily Progress Log — Level 1: AI (`2/10 Tasks Completed`)
+## 📅 Daily Progress Log — Level 1: AI (`4/10 Tasks Completed`)
 
 | Task | Topic | Solution |
 | :--- | :--- | :--- |
 | **Task 01** | Clarify Bugs with AI | [clarify_bugs.py](./AI/clarify_bugs.py) |
 | **Task 02** | Create an AI Chatbot | [create_chatbot.py](./AI/create_chatbot.py) |
 | **Task 03** | Generate Code Comments with AI | [commenter.py](./AI/commenter.py) |
-| **Task 04** | Perform Comparisons with AI | *Locked* |
+| **Task 04** | Perform Comparisons with AI | [compare.py](./AI/compare.py) |
 | **Task 05** | Convert Data with AI | *Locked* |
 | **Task 06** | Use AI as an Email Assistant | *Locked* |
 | **Task 07** | Extract Information with AI | *Locked* |
