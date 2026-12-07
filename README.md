@@ -12,7 +12,7 @@ Bridge the gap between machine learning experimentation and production-ready AI 
 
 ---
 
-## 📅 Daily Progress Log — Level 1: AI (`7/10 Tasks Completed`)
+## 📅 Daily Progress Log — Level 1: AI (`8/10 Tasks Completed`)
 
 | Task | Topic | Solution |
 | :--- | :--- | :--- |
@@ -23,7 +23,7 @@ Bridge the gap between machine learning experimentation and production-ready AI 
 | **Task 05** | Convert Data with AI | [converter.py](./AI/converter.py) |
 | **Task 06** | Use AI as an Email Assistant | [email_assistant.py](./AI/email_assistant.py) |
 | **Task 07** | Extract Information with AI | [resume_extractor.py](./AI/resume_extractor.py) |
-| **Task 08** | Generate Haikus with AI | *Locked* |
+| **Task 08** | Generate Haikus with AI | [haiku_generator.py](./AI/haiku_generator.py) |
 | **Task 09** | Summarize Text with AI | *Locked* |
 | **Task 10** | Translate Content with AI | *Locked* |
 
