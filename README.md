@@ -28,6 +28,11 @@ Bridge the gap between machine learning experimentation and production-ready AI 
 | **Task 10** | Translate Content with AI | [translator.py](./AI/translator.py) |
 
 ---
+## Certificate 💯
+<img width="1187" height="810" alt="kodekloud-course-completion-certificate" src="https://github.com/user-attachments/assets/ca0e1255-e238-418b-9fee-f4a56c12a3e7" />
+
+---
+---
 
 ## 📁 Repository Structure
 
