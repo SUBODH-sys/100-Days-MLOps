@@ -1,13 +1,9 @@
 # 🤖 KodeKloud AI Level 1: LLM Projects with the OpenAI API
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-
 ![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai&logoColor=white)
-
 ![KodeKloud](https://img.shields.io/badge/KodeKloud-AI%20Level%201-orange)
-
 ![Status](https://img.shields.io/badge/Tasks-10%2F10%20Completed-brightgreen)
-
 ![Certified](https://img.shields.io/badge/Certificate-Earned-gold)
 
 Hands-on solutions for the **AI (Level 1)** topic on the
